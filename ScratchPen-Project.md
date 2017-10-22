@@ -18,5 +18,17 @@ Suhas V Kumar
 Raghavendranath Kandula
 Kaustubh Mungale
 Vivek Mishra
+****end
+
 
 Meeting Notes:
+Week1 
+      Meeting 1
+      Meeting 2
+
+
+
+
+
+
+
