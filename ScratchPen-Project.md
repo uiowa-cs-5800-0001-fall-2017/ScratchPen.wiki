@@ -21,10 +21,49 @@ Vivek Mishra
 
 
 
-Meeting Notes:
-Week1 
-      Meeting 1
+Meeting Notes:   
+
+Week1   
+
+      Meeting 1  
+
       Meeting 2
+
+Week2   
+
+      Meeting 1  
+
+      Meeting 2
+
+Week3   
+
+      Meeting 1  
+
+      Meeting 2
+
+
+Week4   
+
+      Meeting 1  
+
+      Meeting 2
+
+
+Week5   
+
+      Meeting 1  
+
+      Meeting 2
+
+
+Week6   
+
+      Meeting 1  
+
+      Meeting 2
+
+[Meeting 1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project/)
+
 
 
 
