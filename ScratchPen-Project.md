@@ -1,6 +1,6 @@
 Welcome to the ScratchPen Project
 
-Description: online platform for kids to create, learn, and collaborate on projects.
+Description: An online platform for kids to create, learn, and collaborate on projects.
 
 Objectives and Project Scope:
 Making kids familiar with the idea of coding and group projects
