@@ -12,7 +12,7 @@ A user can share his project to public and other users can use the code in their
 4. Prior Art: 
 MIT scratch, Codepen, JSFiddle are some of the similar applications that exist currently.
 
-[Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)  
+ 
 
 
  
@@ -29,7 +29,12 @@ Vivek Mishra
 
 Meeting Notes:   
 
-Week1   
+Week1  
+[Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
+
+[Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+
+   
 
    
      
