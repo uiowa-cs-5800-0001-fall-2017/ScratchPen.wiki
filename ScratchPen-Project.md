@@ -19,7 +19,7 @@ Raghavendranath Kandula
 Kaustubh Mungale
 Vivek Mishra
 
-[GitHub](https://github.com/)
+
 
 
 
@@ -27,28 +27,28 @@ Meeting Notes:
 
 Week1   
 
-      Meeting 1  
+      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)  
 
-      Meeting 2
+      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
 
 Week2   
 
-      Meeting 1  
+      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
 
-      Meeting 2
+      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
 
 Week3   
 
-      Meeting 1  
+       Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
 
-      Meeting 2
+      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
 
 
 Week4   
 
-      Meeting 1  
+      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
 
-      Meeting 2
+      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
 
 
 Week5   
