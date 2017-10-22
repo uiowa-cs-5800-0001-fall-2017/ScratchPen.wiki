@@ -20,59 +20,25 @@ Kaustubh Mungale
 Vivek Mishra
 
 
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
-
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
-
+     
 
 
 Meeting Notes:   
 
 Week1   
 
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)  
-
+   
      
 
 Week2   
 
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
-
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
+    
 
 Week3   
 
-       Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
-
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
+      
 
 
 Week4   
 
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
-
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)
-
-
-Week5   
-
-      Meeting 1  
-
-      Meeting 2
-
-
-Week6   
-
-      Meeting 1  
-
-      Meeting 2
-
-[Meeting 1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project/)
-
-
-
-
-
-
-
-
+      
