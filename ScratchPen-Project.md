@@ -11,6 +11,10 @@ For comments,  a user can delete, modify, and create a comment.
 A user can share his project to public and other users can use the code in their projects.
 4. Prior Art: 
 MIT scratch, Codepen, JSFiddle are some of the similar applications that exist currently.
+
+[Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)  
+
+
  
 Team Members: 
 Sarah Pisini
