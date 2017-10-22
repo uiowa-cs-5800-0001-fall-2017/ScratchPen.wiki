@@ -45,28 +45,28 @@ Vivek Mishra
 **Meeting Notes:**
 
 **Week1**  
-* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W1-M1)   
 
-* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W1-M2) 
 
 
 **Week2**  
-* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W2-M1)   
 
-* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W2-M2) 
 
     
 **Week3**  
-* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W3-M1)   
 
-* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W3-M2) 
      
 
 **Week4**
 
-* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W4-M1)   
 
-* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W4-M2) 
   
    
 
