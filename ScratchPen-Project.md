@@ -47,15 +47,16 @@ Week2
     
 
 Week3   
+[Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
 
-      [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
+[Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+     
 
-      [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+Week4 
+[Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
 
-
-Week4   
-    [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes)   
-
-     [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+[Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/ScratchPen-Project-Meeting-Notes) 
+  
+   
 
       
