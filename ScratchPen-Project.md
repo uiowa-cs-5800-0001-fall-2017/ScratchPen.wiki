@@ -1,0 +1,22 @@
+Welcome to the ScratchPen Project
+
+Description: online platform for kids to create, learn, and collaborate on projects.
+
+Objectives and Project Scope:
+Making kids familiar with the idea of coding and group projects
+We make use of scratch blocks to create blocks helpful for kids to create stories. 
+We plan to use GitHub like version control system for code reuse and collaboration. Features include commenting and liking a story.  	
+We also maintain a user profile.
+For comments,  a user can delete, modify, and create a comment. 
+A user can share his project to public and other users can use the code in their projects.
+4. Prior Art: 
+MIT scratch, Codepen, JSFiddle are some of the similar applications that exist currently.
+ 
+Team Members: 
+Sarah Pisini
+Suhas V Kumar
+Raghavendranath Kandula
+Kaustubh Mungale
+Vivek Mishra
+
+Meeting Notes:
