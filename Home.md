@@ -37,18 +37,19 @@ MIT scratch, Codepen, JSFiddle are some of the similar applications that exist c
 **Team Members:**  
 
 
-Sarah Pisini  
+* Sarah Pisini  
 
-Suhas V Kumar  
+* Suhas V Kumar  
 
-Raghavendranath Kandula  
+* Raghavendranath Kandula  
 
-Kaustubh Mungale  
+* Kaustubh Mungale  
 
-Vivek Mishra  
+* Vivek Mishra  
      
 
 <br />
+
 **Meeting Notes:**
 
 **Week1**  
