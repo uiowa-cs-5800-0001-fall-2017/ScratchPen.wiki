@@ -1,7 +1,7 @@
 
 **Welcome to the ScratchPen Project!**            
    
-  
+  <br />
     
        
 
@@ -12,7 +12,7 @@
 
 **Description:** An online platform for kids to create, learn, and collaborate on projects.
 
-
+<br />
 
 **Objectives and Project Scope:**
 
@@ -27,14 +27,15 @@ We also maintain a user profile.
 For comments,  a user can delete, modify, and create a comment.  
 
 A user can share his project to public and other users can use the code in their projects.  
-
+<br />
 **Prior Art:**
-
 MIT scratch, Codepen, JSFiddle are some of the similar applications that exist currently. 
 
 
- 
+ <br />
+
 **Team Members:**  
+
 
 Sarah Pisini  
 
@@ -47,7 +48,7 @@ Kaustubh Mungale
 Vivek Mishra  
      
 
-
+<br />
 **Meeting Notes:**
 
 **Week1**  
