@@ -1,4 +1,4 @@
-**Meeting 1 (October 24 )**  
+**Meeting 1 (Tuesday, October 24 )**  
 
 
 Team members got tasks assigned to them for the week  
