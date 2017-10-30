@@ -11,7 +11,7 @@
 
 -Saving and retrieving blocks for a logged in user - 10% complete  
 
-* Created and assigned future tasks and backlogs  
+* Created and assigned future tasks and backlogs to be completed by  **Nov 6**
 
 Continue saving and retrieving blocks for logged in user (Vivek, Sarah)  
 
