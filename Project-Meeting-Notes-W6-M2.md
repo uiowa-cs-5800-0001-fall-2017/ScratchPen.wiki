@@ -1,4 +1,4 @@
-**Meeting 2 (October 29)**  
+**Meeting 2 (Sunday, October 29)**  
 
 * Team discussed on progress and status of tasks being done by members  
 
