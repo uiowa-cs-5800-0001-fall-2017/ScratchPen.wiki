@@ -77,5 +77,54 @@ MIT scratch, Codepen, JSFiddle are some of the similar applications that exist c
 * [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W4-M2) 
   
    
+**Week5**
+
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W5-M1)   
+
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W5-M2) 
+
+**Week6**
+
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W6-M1)   
+
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W6-M2) 
+
+**Week7**
+
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W7-M1)   
+
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W7-M2) 
+
+**Week8**
+
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W8-M1)   
+
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W8-M2) 
+
+**Week10**
+
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W10-M1)   
+
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W10-M2) 
+
+**Week11**
+
+* [Meeting1](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W11-M1)   
+
+* [Meeting2](https://github.com/uiowa-cs-5800-0001-fall-2017/ScratchPen/wiki/Project-Meeting-Notes-W11-M2) 
+  
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
 
       
